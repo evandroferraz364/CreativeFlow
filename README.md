@@ -2,7 +2,7 @@
 
 Sistema de gerenciamento de fluxo criativo para agências de publicidade, desenvolvido em Java com Programação Orientada a Objetos.
 
-Projeto A3 — ADS · Ânima Educação · 2025
+Projeto A3 — ADS · Ânima Educação · 2026
 
 ---
 
@@ -30,4 +30,4 @@ java -cp bin Main
 
 ## Desenvolvedor
 
-Evandro Ferraz — Campinas, SP · 2025
+Evandro Ferraz — Piracicaba, SP · 2026
